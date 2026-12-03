@@ -18,7 +18,7 @@ L'empreinte SHA-256 du ZIP figure dans les notes de chaque version.
 
 ## Installer
 
-- **Windows** : décompressez le ZIP, puis double-cliquez sur `1_DEMARRER_OraScore.bat`.
+- **Windows** : clic droit sur le ZIP → Propriétés → cochez « Débloquer » → OK, puis décompressez et double-cliquez sur `1_DEMARRER_OraScore.bat` (sans cela, le Contrôle intelligent des applications de Windows 11 bloque le lanceur).
 - **Linux** (Oracle Linux / RHEL 7, 8, 9) : `unzip`, puis `./linux/install_linux.sh`.
 
 Python est inclus : ni droits administrateur, ni Oracle Client, ni accès internet.
